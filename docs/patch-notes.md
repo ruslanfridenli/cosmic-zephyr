@@ -1,2 +1,3 @@
 # patch notes
 - patch 1 — cosmic zephyr — neon runner
+- patch 2 — cosmic zephyr — neon runner
